@@ -1,6 +1,8 @@
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+# Karthik G
+### `M.Sc. Computer Science` • `Python & Web Developer`
+📍 **Chennai, India** | 🎯 **Open to Paid Software & Web Internships**
+
+---
 
 ### About Me
 I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**, after completing my **B.Sc. Computer Science** at **A.M. Jain College**. I enjoy building clean web applications, writing structured Python programs, and designing relational databases.
@@ -15,9 +17,9 @@ I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**,
 
 | Domain | Verified Technologies |
 | :--- | :--- |
-| **Languages** | Python, Java, JavaScript, SQL, HTML5, CSS3 |
-| **Database & Systems** | MySQL / RDBMS, Operating Systems, Computer Networks |
-| **Developer Tools** | Git, GitHub, VS Code |
+| **Languages** | `Python` • `Java` • `JavaScript` • `SQL` • `HTML5` • `CSS3` |
+| **Database & Systems** | `MySQL / RDBMS` • `Operating Systems` • `Computer Networks` |
+| **Developer Tools** | `Git` • `GitHub` • `VS Code` |
 
 ---
 
@@ -29,10 +31,7 @@ I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**,
 
 ### Connect With Me
 * **Email:** `thekarthikg.official@gmail.com`
-* **GitHub:** https://github.com
+* **GitHub:** `@thekarthikgofficial`
 
 ---
-
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+*Built with intention • Hosted on GitHub*
