@@ -1,8 +1,8 @@
-# Karthik G
-### `M.Sc. Computer Science` • `Python & Web Developer`
-📍 **Chennai, India** | 🎯 **Open to Paid Software & Web Internships**
+<div align="center">
+  <img src="./assets/karthik-hero.svg" alt="Karthik G — M.Sc. Computer Science" width="100%" />
+</div>
 
----
+<br/>
 
 ### About Me
 I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**, after completing my **B.Sc. Computer Science** at **A.M. Jain College**. I enjoy building clean web applications, writing structured Python programs, and designing relational databases.
@@ -34,4 +34,7 @@ I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**,
 * **GitHub:** `@thekarthikgofficial`
 
 ---
-*Built with intention • Hosted on GitHub*
+
+<div align="center">
+  <sub>Built with intention • Hosted on GitHub</sub>
+</div>
