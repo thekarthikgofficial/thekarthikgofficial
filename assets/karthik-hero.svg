@@ -1,39 +1,31 @@
-<svg width="860" height="220" viewBox="0 0 860 220" fill="none" xmlns="http://www.org/2000/svg">
-  <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10070C"/>
-      <stop offset="50%" stop-color="#190B12"/>
-      <stop offset="100%" stop-color="#451126"/>
-    </linearGradient>
-    <linearGradient id="roseLine" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#701A3D" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#E5B5C7" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#701A3D" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#701A3D" stroke-width="0.6" stroke-opacity="0.28"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220">
+  <rect width="860" height="220" rx="14" fill="#190B12"/>
+  <rect x="1" y="1" width="858" height="218" rx="13" fill="none" stroke="#701A3D" stroke-width="2"/>
 
-  <rect width="860" height="220" rx="14" fill="url(#bgGrad)" stroke="#701A3D" stroke-width="1.2"/>
-  <rect width="860" height="220" rx="14" fill="url(#techGrid)"/>
+  <circle cx="760" cy="110" r="68" fill="none" stroke="#C77B9B" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="6 6"/>
+  <circle cx="760" cy="110" r="44" fill="none" stroke="#E5B5C7" stroke-width="1" stroke-opacity="0.3"/>
 
-  <circle cx="760" cy="110" r="68" stroke="#C77B9B" stroke-width="0.8" stroke-opacity="0.25" stroke-dasharray="6 6">
-    <animateTransform attributeName="transform" type="rotate" from="0 760 110" to="360 760 110" dur="28s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="760" cy="110" r="44" stroke="#E5B5C7" stroke-width="0.8" stroke-opacity="0.2"/>
+  <path d="M48 174 H468" stroke="#E5B5C7" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
 
-  <text x="48" y="84" fill="#F8F0F3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="700" letter-spacing="0.5">
+  <text x="48" y="84"
+        fill="#F8F0F3"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="36"
+        font-weight="700">
     Karthik G
   </text>
-  <text x="48" y="118" fill="#E5B5C7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="500">
-    M.Sc. Computer Science  |  Python and Web Developer
-  </text>
-  <text x="48" y="148" fill="#C77B9B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
-    A.M. Jain College, Chennai  •  Open to Paid Software and Web Internships
+
+  <text x="48" y="118"
+        fill="#E5B5C7"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16">
+    M.Sc. Computer Science | Python and Web Developer
   </text>
 
-  <rect x="48" y="172" width="420" height="2.5" rx="1.25" fill="url(#roseLine)">
-    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.5s" repeatCount="indefinite"/>
-  </rect>
+  <text x="48" y="148"
+        fill="#C77B9B"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="13">
+    A.M. Jain College, Chennai | Open to Paid Software and Web Internships
+  </text>
 </svg>
