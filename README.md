@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="https://githubusercontent.com" alt="Karthik G — M.Sc. Computer Science" width="100%" />
+  <img src="https://vercel.app" width="100%" />
 </div>
-
-<br/>
 
 ### About Me
 I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**, after completing my **B.Sc. Computer Science** at **A.M. Jain College**. I enjoy building clean web applications, writing structured Python programs, and designing relational databases.
@@ -36,5 +34,5 @@ I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**,
 ---
 
 <div align="center">
-  <sub>Built with intention • Hosted on GitHub</sub>
+  <img src="https://vercel.app" width="100%" />
 </div>
