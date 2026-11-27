@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**thekarthikgofficial/thekarthikgofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi there, I'm Karthik G 👋
 
-Here are some ideas to get you started:
+🎓 **M.Sc. Computer Science** Student (B.Sc. CS Graduate from A.M. Jain College, Chennai)  
+💻 **Tech Focus:** Python Programming, Web Development & Database Management  
+🚀 **Currently looking for:** Paid Software / Web / Python Development Internships  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Core Skills
+* **Programming:** Python, Java, JavaScript, HTML5, CSS3
+* **Database & Core CS:** MySQL / RDBMS, Data Structures, Operating Systems, Computer Networks
+* **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📚 Academic Highlights
+* Scored **90%+ (O Grade)** in Python Coding, Web Development & System Administration
+* Strong foundation in relational database design and backend logic
+
+---
+
+### 📫 Connect With Me
+* **Email:** thekarthikg.official@gmail.com
+* **Location:** Chennai, Tamil Nadu, India
+  
