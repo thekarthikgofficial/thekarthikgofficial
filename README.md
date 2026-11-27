@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/karthik-hero.svg" alt="Karthik G — M.Sc. Computer Science" width="100%" />
+  <img src="https://githubusercontent.com" alt="Karthik G — M.Sc. Computer Science" width="100%" />
 </div>
 
 <br/>
@@ -31,7 +31,7 @@ I am a **Computer Science postgraduate (M.Sc. CS)** based in **Chennai, India**,
 
 ### Connect With Me
 * **Email:** `thekarthikg.official@gmail.com`
-* **GitHub:** [://github.com](https://://github.com)
+* **GitHub:** https://github.com
 
 ---
 
